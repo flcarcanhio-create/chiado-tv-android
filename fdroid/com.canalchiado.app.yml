@@ -1,0 +1,32 @@
+Categories:
+  - Multimedia
+License: MIT
+AuthorName: Chiado
+WebSite: https://canal-chiado-dfnx2w.freebuff.site
+SourceCode: https://github.com/flcarcanhio-create/chiado-tv-android
+IssueTracker: https://github.com/flcarcanhio-create/chiado-tv-android/issues
+
+AutoName: Chiado TV
+Summary: TV de tubo com o acervo da TV brasileira
+Description: |
+  App Android do Chiado TV. Abre o site dentro do app, em tela cheia.
+  Gratuito, sem cadastro e sem anúncios de terceiros.
+
+  Use apenas bibliotecas de código aberto (sem Firebase, Google Analytics ou Play Services).
+
+RepoType: git
+Repo: https://github.com/flcarcanhio-create/chiado-tv-android
+
+Builds:
+  - versionName: '1.0'
+    versionCode: 1
+    commit: main
+    subdir: android
+    gradle:
+      - yes
+    prebuild: npm install && npx cap add android && npx cap sync android
+
+AutoUpdateMode: None
+UpdateCheckMode: None
+CurrentVersion: 1.0
+CurrentVersionCode: 1
