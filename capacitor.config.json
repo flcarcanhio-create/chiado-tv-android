@@ -1,0 +1,14 @@
+{
+  "appId": "com.canalchiado.app",
+  "appName": "Chiado TV",
+  "webDir": "www",
+  "server": {
+    "url": "https://canal-chiado-dfnx2w.freebuff.site",
+    "cleartext": false,
+    "allowNavigation": ["canal-chiado-dfnx2w.freebuff.site", "canalchiado.com", "*.googlevideo.com", "*.ytimg.com", "*.youtube.com"]
+  },
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#07080c"
+  }
+}
